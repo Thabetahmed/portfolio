@@ -1,0 +1,11 @@
+.git/
+.github/
+node_modules/
+dist/
+playwright-report/
+test-results/
+tests/
+public/assets/about-curiosity-v2.png
+public/assets/about-curiosity-v2.webp
+*.log
+*.md
