@@ -68,7 +68,7 @@ export const projects: Project[] = [
     year: '2026',
     description:
       'A data-efficient framework that transfers knowledge from label-rich European PASTIS imagery to Algerian Sentinel-2 data.',
-    outcome: '93.2% ± 1.9% cereal F1-score',
+    outcome: '93.2% ± 1.2% macro F1-score',
     technologies: ['PyTorch', 'Swin Transformer', 'Sentinel-2', 'FDA', 'Google Earth Engine'],
     repositoryUrl:
       'https://github.com/Thabetahmed/FDA-Swin-Crop-Classification-and-Domain-Adaption',
